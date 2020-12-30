@@ -24,9 +24,7 @@ Ver la página [Guía de git](Guía-de-git).
 `todo`
 
 
-## Contribuir
+## ¿Quieres contribuir al proyecto?
 
-Si estás interesado en contribuir con el proyecto estaría bueno que leas [las reglas](https://link-a-las-reglas.com)
-Es importante que:
-* Sigas la nomenclatura adecuada a la hora de publicar `commits`
-* Subas commits lo mas cortito y conciso posible.
+* ¿No sabes como? - Te dejo una [guía para orientarte](https://github.com/firstcontributions/first-contributions/blob/master/translations/README.es.md).
+* Te recomiendo que leas las [reglas para contribuir](https://reglas.com)
